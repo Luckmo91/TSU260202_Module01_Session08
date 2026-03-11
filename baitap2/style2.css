@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #F08080;
+    color: aliceblue;
+    display: flex;
+    flex-wrap:wrap;
+    gap: 5px;
+    height: 140px;
+    padding: 10px 10px;
+    
+}
+
+.cot {
+    border: 1px solid white;
+    width: calc(25% - 5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 1024px)  {
+    .cot {
+        width: calc(50% - 5px);
+    }
+    
+}
+
+@media screen and (max-width: 390px)  {
+    .cot {
+        width: calc(100% - 5px);
+    }
+    
+}
+

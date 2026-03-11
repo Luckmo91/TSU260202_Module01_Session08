@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container {
+    color: aliceblue;
+    background-color: #222222;
+    display: flex;
+    flex-wrap: wrap; 
+    height: 150px;
+}
+
+.thongtin {
+    width: calc(50% - 0px);
+}
+
+@media screen and (max-width: 1024px) {
+    .thongtin{
+        width: calc(100% - 0px);
+    }
+}

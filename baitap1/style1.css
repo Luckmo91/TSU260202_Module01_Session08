@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container {
+    background-color: #ADD8E6;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px; 
+}
+.khoi {
+     width: calc(50% - 5px);
+     border: 1px solid #ccc;
+     height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      
+}
+.large {
+    width: 100%;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 1024px) {
+  .khoi {
+    width: calc(100% - 20px);
+  }
+}
